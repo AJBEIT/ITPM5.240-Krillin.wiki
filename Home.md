@@ -1,5 +1,5 @@
 # ITPM5.240 - Krillin
-(Copy of README.md)
+![hampter](https://github.com/AJBEIT/ITPM5.240-Krillin/blob/main/hampter.png)
 
 ## Group Krillin - Group members:
 
