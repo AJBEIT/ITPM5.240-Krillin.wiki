@@ -33,4 +33,4 @@
 * [Iteration 3 progress report](https://github.com/AJBEIT/ITPM5.240-Krillin/blob/main/Iteration%203/Progress%20Report%203%20-%20Krillin.docx)
 
 ## Final Page
-* [Ecommerce website](https://ajbeit.github.io/ITPM5.240-Krillin/)
+* https://ajbeit.github.io/ITPM5.240-Krillin/
